@@ -45,6 +45,7 @@ The Decision Tree model with a 0.3 prediction threshold achieved:
 
 ## Power BI Dashboard
 An interactive dashboard was developed to analyze customer churn using KPIs, charts, and slicers.
+![Customer Churn Dashboard](Customer-Churn-Prediction.PNG)
 
 ## Repository Files
 - `Customer_Churn_Prediction.ipynb` – Complete project notebook.
@@ -52,6 +53,7 @@ An interactive dashboard was developed to analyze customer churn using KPIs, cha
 - `Customer_Churn_Feature_Engineered.csv` – Feature-engineered dataset.
 - `Customer_Churn_Predictions.csv` – Model prediction results.
 - `Customer-Churn-Predication.pbix` – Power BI dashboard.
+
 
 ## Conclusion
 This project demonstrates how Machine Learning can help businesses identify customers at risk of leaving and support data-driven customer retention strategies.
